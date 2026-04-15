@@ -1,0 +1,2 @@
+for angka in{5, 1, 9, 3}:
+    print(angka)
